@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Manillas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Encabezado -->
+  <header>
+    <h1>Aura Manillas</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Sección inicio -->
+  <section id="inicio">
+    <h2>Brilla con tu aura ✨</h2>
+    <p>Manillas juveniles llenas de energía y estilo.</p>
+  </section>
+
+  <!-- Catálogo -->
+  <section id="catalogo">
+    <h2>Nuestro Catálogo</h2>
+    <div class="galeria">
+      <img src="manilla1.jpg" alt="Manilla 1">
+      <img src="manilla2.jpg" alt="Manilla 2">
+      <img src="manilla3.jpg" alt="Manilla 3">
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto">
+    <h2>Contáctanos</h2>
+    <p>📲 Escríbenos al <a href="https://wa.me/57XXXXXXXXX" target="_blank">WhatsApp</a></p>
+    <p>📸 Síguenos en <a href="#">Instagram</a></p>
+  </section>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>© 2025 Aura Manillas. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
